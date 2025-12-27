@@ -1,0 +1,284 @@
+{
+  "package": "taxi.tap30.passenger",
+  "udid": "RFCX415QRAT",
+  "app_version": "6.15.0",
+  "run_id": "20251227_185920_715726",
+  "started_at": 1766849360.7157226,
+  "ended_at": 1766849425.521886,
+  "duration_sec": 64.81,
+  "interval_sec": 2.0,
+  "max_duration_sec": 600.0,
+  "issue_counts": {
+    "ANR": 0,
+    "Hang": 0,
+    "Stutter": 0,
+    "Minor_Stutter": 0
+  },
+  "fps_avg": {
+    "p50": 5.46,
+    "p90": 9.46,
+    "p95": 12.46,
+    "p99": 37.69,
+    "janky_percentage": 3.56,
+    "total_frames": 5599,
+    "janky_frames": 163,
+    "samples": 13
+  },
+  "last_fps": {
+    "total_frames": 1280,
+    "janky_frames": 33,
+    "janky_percentage": 2.58,
+    "p50": 5,
+    "p90": 11,
+    "p95": 14,
+    "p99": 32
+  },
+  "screenshots": {},
+  "issue_events": {
+    "ANR": [],
+    "Hang": [],
+    "Stutter": [],
+    "Minor_Stutter": []
+  },
+  "events": [
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849361.6153553,
+      "data": {}
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849378.289669,
+      "data": {
+        "fps": {
+          "total_frames": 131,
+          "janky_frames": 4,
+          "janky_percentage": 3.05,
+          "p50": 7,
+          "p90": 7,
+          "p95": 9,
+          "p99": 38
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849380.7344139,
+      "data": {
+        "fps": {
+          "total_frames": 159,
+          "janky_frames": 4,
+          "janky_percentage": 2.52,
+          "p50": 7,
+          "p90": 7,
+          "p95": 8,
+          "p99": 38
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849383.1478298,
+      "data": {
+        "fps": {
+          "total_frames": 159,
+          "janky_frames": 4,
+          "janky_percentage": 2.52,
+          "p50": 7,
+          "p90": 7,
+          "p95": 8,
+          "p99": 38
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849385.5398698,
+      "data": {
+        "fps": {
+          "total_frames": 327,
+          "janky_frames": 6,
+          "janky_percentage": 1.83,
+          "p50": 5,
+          "p90": 7,
+          "p95": 9,
+          "p99": 38
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849387.900351,
+      "data": {
+        "fps": {
+          "total_frames": 578,
+          "janky_frames": 11,
+          "janky_percentage": 1.9,
+          "p50": 5,
+          "p90": 8,
+          "p95": 10,
+          "p99": 31
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849392.5253532,
+      "data": {}
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849394.7626448,
+      "data": {}
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849396.962432,
+      "data": {
+        "fps": {
+          "total_frames": 61,
+          "janky_frames": 4,
+          "janky_percentage": 6.56,
+          "p50": 5,
+          "p90": 8,
+          "p95": 13,
+          "p99": 38
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849399.3292923,
+      "data": {
+        "fps": {
+          "total_frames": 95,
+          "janky_frames": 4,
+          "janky_percentage": 4.21,
+          "p50": 5,
+          "p90": 6,
+          "p95": 10,
+          "p99": 38
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849401.6933663,
+      "data": {
+        "fps": {
+          "total_frames": 155,
+          "janky_frames": 12,
+          "janky_percentage": 7.74,
+          "p50": 5,
+          "p90": 15,
+          "p95": 21,
+          "p99": 57
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849404.061733,
+      "data": {
+        "fps": {
+          "total_frames": 328,
+          "janky_frames": 16,
+          "janky_percentage": 4.88,
+          "p50": 5,
+          "p90": 15,
+          "p95": 16,
+          "p99": 40
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849406.4595525,
+      "data": {
+        "fps": {
+          "total_frames": 536,
+          "janky_frames": 17,
+          "janky_percentage": 3.17,
+          "p50": 5,
+          "p90": 9,
+          "p95": 15,
+          "p99": 38
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849408.8328197,
+      "data": {
+        "fps": {
+          "total_frames": 764,
+          "janky_frames": 21,
+          "janky_percentage": 2.75,
+          "p50": 5,
+          "p90": 12,
+          "p95": 15,
+          "p99": 32
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849411.1616442,
+      "data": {
+        "fps": {
+          "total_frames": 1026,
+          "janky_frames": 27,
+          "janky_percentage": 2.63,
+          "p50": 5,
+          "p90": 11,
+          "p95": 14,
+          "p99": 32
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849413.5378919,
+      "data": {
+        "fps": {
+          "total_frames": 1280,
+          "janky_frames": 33,
+          "janky_percentage": 2.58,
+          "p50": 5,
+          "p90": 11,
+          "p95": 14,
+          "p99": 32
+        }
+      }
+    },
+    {
+      "package": "taxi.tap30.passenger",
+      "udid": "RFCX415QRAT",
+      "ts": 1766849423.3947353,
+      "data": {}
+    }
+  ],
+  "metrics_selected": [
+    "anr",
+    "hang",
+    "jank",
+    "stutter",
+    "minor_stutter"
+  ]
+}

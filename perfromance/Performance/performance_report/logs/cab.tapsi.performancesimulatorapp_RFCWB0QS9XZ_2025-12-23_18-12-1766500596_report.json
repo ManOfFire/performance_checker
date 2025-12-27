@@ -1,0 +1,335 @@
+[
+  {
+    "timestamp": "2025-12-23T18:06:37.256680",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 102989,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      },
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180636.png"
+  },
+  {
+    "timestamp": "2025-12-23T18:06:40.792854",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 103841,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      }, 
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180640.png"
+  },
+  {
+    "timestamp": "2025-12-23T18:06:44.266774",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 104659,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      },
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180643.png"
+  },
+  {
+    "timestamp": "2025-12-23T18:06:47.689415",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 105495,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      },
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180647.png"
+  },
+  {
+    "timestamp": "2025-12-23T18:06:51.124098",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 106303,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      },
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180650.png"
+  },
+  {
+    "timestamp": "2025-12-23T18:06:54.535641",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 107133,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      },
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180654.png"
+  },
+  {
+    "timestamp": "2025-12-23T18:06:57.866892",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 107925,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      },
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180657.png"
+  },
+  {
+    "timestamp": "2025-12-23T18:07:01.209682",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 108731,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      },
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180700.png"
+  },
+  {
+    "timestamp": "2025-12-23T18:07:04.553808",
+    "package": "cab.tapsi.performancesimulatorapp",
+    "udid": "RFCWB0QS9XZ",
+    "issue": "ANR",
+    "metrics": {
+      "total_frames": {
+        "value": 109539,
+        "unit": "frames"
+      },
+      "janky_frames": {
+        "value": 1,
+        "unit": "frames"
+      },
+      "janky_percentage": {
+        "value": 0.0,
+        "unit": "percent"
+      },
+      "p50": {
+        "value": 6,
+        "unit": "ms"
+      },
+      "p90": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p95": {
+        "value": 7,
+        "unit": "ms"
+      },
+      "p99": {
+        "value": 8,
+        "unit": "ms"
+      }
+    },
+    "screenshot": "/home/milad/Projects/qa-monorepo/apps/passenger/resources/Performance/performance_report/screenshots/ANR_RFCWB0QS9XZ_20251223_180704.png"
+  }
+]

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Performance & UI Monitoring</title>
+    <style>
+        :root { --bg:#0f172a; --panel:#111827; --text:#f8fafc; --muted:#94a3b8; --accent:#22c55e; --accent2:#3b82f6; --danger:#ef4444; --warn:#f59e0b; --border:#1f2937; }
+        body { font-family: system-ui, -apple-system, Segoe UI, Roboto; direction: ltr; margin: 0; background: var(--bg); color: var(--text); }
+        .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+        .header { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
+        .title { font-size: 20px; font-weight: 700; }
+        .status { padding:4px 8px; border-radius:8px; font-size:12px; background:#0b1220; border:1px solid var(--border); }
+        .panel { background: var(--panel); border:1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+        .row { display:flex; gap: 12px; align-items:center; }
+        .col { flex: 1; }
+        label { display:block; margin-bottom:6px; color: var(--muted); }
+        input, select { width:100%; background:#0b1220; border:1px solid var(--border); border-radius:8px; color:var(--text); padding:8px; }
+        button { padding:10px 14px; border:none; border-radius:10px; cursor:pointer; background:#0b1220; color:var(--text); border:1px solid var(--border); }
+        button.primary { background: var(--accent2); border-color: var(--accent2); }
+        button.danger { background: var(--danger); border-color: var(--danger); }
+        button:disabled { opacity:.6; cursor:not-allowed; }
+        .actions { display:flex; gap:10px; }
+        .metrics { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+        .list { list-style:none; padding:0; margin:0; }
+        .list li { margin:6px 0; display:flex; align-items:center; justify-content:space-between; }
+        .tag { display:inline-block; background:#0b1220; padding:2px 6px; border:1px solid var(--border); border-radius:6px; color:var(--muted); margin-right:6px; }
+        .toolbar { display:flex; gap:8px; margin-top:8px; }
+        .grid { display:grid; grid-template-columns: 1.1fr .9fr; gap:12px; }
+        .cards { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; }
+        select.multiple { width:100%; min-height:210px; background:#0b1220; border:1px solid var(--border); border-radius:10px; color:var(--text); padding:8px; }
+        select.multiple optgroup { color:var(--muted); }
+        select.multiple option { color:var(--text); }
+        .search { width:100%; margin-top:8px; background:#0b1220; border:1px solid var(--border); border-radius:8px; color:var(--text); padding:8px; }
+        .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+        .chip { display:inline-flex; align-items:center; gap:6px; background:#0b1220; border:1px solid var(--border); border-radius:999px; padding:4px 10px; color:var(--text); cursor:pointer; }
+        .chip:hover { border-color: var(--accent2); }
+        .card { background:#0b1220; border:1px solid var(--border); border-radius:10px; padding:10px; }
+        .card .k { color:var(--muted); font-size:12px; }
+        .card .v { font-size:16px; font-weight:600; }
+        .feed { max-height: 320px; overflow:auto; border:1px solid var(--border); border-radius:10px; }
+        .feed-item { padding:10px; border-bottom:1px solid var(--border); }
+        .feed-item:last-child { border-bottom:none; }
+        .issue { display:inline-block; padding:4px 8px; border-radius:8px; font-size:12px; }
+        .issue.ANR { background: rgba(239,68,68,.15); color:#fecaca; border:1px solid rgba(239,68,68,.5);}
+        .issue.Hang { background: rgba(245,158,11,.15); color:#fde68a; border:1px solid rgba(245,158,11,.5);}
+        .issue.Stutter { background: rgba(59,130,246,.15); color:#bfdbfe; border:1px solid rgba(59,130,246,.5);}
+        .issue.Minor_Stutter { background: rgba(34,197,94,.15); color:#bbf7d0; border:1px solid rgba(34,197,94,.5);}
+        .muted { color: var(--muted); font-size:12px; }
+        .raw { background:#0b1220; border:1px solid var(--border); border-radius:10px; max-height:320px; overflow:auto; padding:8px; }
+        .footer { display:flex; align-items:center; justify-content:space-between; margin-top:8px; }
+        .error { color:#fecaca; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="title">Performance & UI Monitoring</div>
+            <div id="status" class="status">Status: Stopped</div>
+        </div>
+        <div class="panel">
+            <div class="row">
+                <div class="col">
+                    <label>Device</label>
+                    <div class="row">
+                        <select id="device"></select>
+                        <button id="refreshDevices">Refresh</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <label>Package</label>
+                    <input type="text" id="package" placeholder="com.example.app">
+                </div>
+                <div class="col">
+                    <label>Sampling Interval (sec)</label>
+                    <input type="number" id="interval" min="0.5" step="0.5" value="2">
+                </div>
+                <div class="col">
+                    <label>Max Duration (min)</label>
+                    <input type="number" id="durationMin" min="1" step="1" value="30">
+                </div>
+            </div>
+        </div>
+        <div class="panel">
+            <div class="row">
+                <div class="col">
+                    <div class="row" style="align-items:flex-start;">
+                        <div class="col">
+                            <div class="row" style="justify-content:space-between;">
+                                <div>Performance</div>
+                                <div class="toolbar">
+                                    <button id="selectAllPerf">Select All</button>
+                                    <button id="clearPerf">Clear</button>
+                                </div>
+                            </div>
+                            <select id="perfSelect" class="multiple" multiple></select>
+                        </div>
+                        <div class="col">
+                            <div class="row" style="justify-content:space-between;">
+                                <div>UI</div>
+                                <div class="toolbar">
+                                    <button id="selectAllUi">Select All</button>
+                                    <button id="clearUi">Clear</button>
+                                </div>
+                            </div>
+                            <select id="uiSelect" class="multiple" multiple></select>
+                        </div>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button id="start" class="primary">Start Monitoring</button>
+                    <button id="stop" class="danger" disabled>Stop</button>
+                    <button id="report">Open Report</button>
+                    <button id="history">Open History</button>
+                </div>
+            </div>
+        </div>
+        <div class="panel"><div id="msg" class="muted"></div></div>
+    </div>
+    <script>
+        let es = null;
+        let running = false;
+        let events = [];
+        function setStatus(text) { document.getElementById("status").textContent = "Status: " + text; }
+        function setMsg(text, isError=false) { const el = document.getElementById("msg"); el.textContent = text || ""; el.className = isError ? "error" : "muted"; }
+        async function loadDevices() {
+            try {
+                const r = await fetch("/api/devices/");
+                const j = await r.json();
+                const s = document.getElementById("device");
+                s.innerHTML = "";
+                if (!j.devices || j.devices.length === 0) {
+                    const o = document.createElement("option");
+                    o.value = "";
+                    o.textContent = "No devices found";
+                    s.appendChild(o);
+                } else {
+                    j.devices.forEach(d => {
+                        const o = document.createElement("option");
+                        o.value = d;
+                        o.textContent = d;
+                        s.appendChild(o);
+                    });
+                }
+            } catch(e) {
+                setMsg("Error fetching devices list", true);
+            }
+        }
+        async function loadMetrics() {
+            try {
+                const r = await fetch("/api/metrics/");
+                const j = await r.json();
+                renderDropdown(j.performance, document.getElementById("perfSelect"));
+                renderDropdown(j.ui, document.getElementById("uiSelect"));
+            } catch(e) {
+                setMsg("Error fetching metrics list", true);
+            }
+        }
+        function renderDropdown(obj, selectEl) {
+            selectEl.innerHTML = "";
+            if (!obj || typeof obj !== "object") return;
+            Object.keys(obj).forEach(cat => {
+                const group = document.createElement("optgroup");
+                group.label = cat;
+                (obj[cat] || []).forEach(m => {
+                    const opt = document.createElement("option");
+                    opt.value = m.key;
+                    opt.textContent = m.name;
+                    opt.dataset.cat = cat;
+                    group.appendChild(opt);
+                });
+                selectEl.appendChild(group);
+            });
+        }
+        
+        function enableMultiSelect(selectEl) {
+            selectEl.addEventListener("mousedown", function(e) {
+                if (e.target && e.target.tagName && e.target.tagName.toLowerCase() === "option") {
+                    e.preventDefault();
+                    e.target.selected = !e.target.selected;
+                }
+            });
+        }
+        function getSelectedMetrics() {
+            const perfSel = document.getElementById("perfSelect");
+            const uiSel = document.getElementById("uiSelect");
+            const metrics = [];
+            Array.from(perfSel.selectedOptions).forEach(o => metrics.push(o.value));
+            Array.from(uiSel.selectedOptions).forEach(o => metrics.push(o.value));
+            return metrics;
+        }
+        function setButtonsState() {
+            document.getElementById("start").disabled = running;
+            document.getElementById("stop").disabled = !running;
+        }
+        
+        function generateReport() {
+            const udid = document.getElementById("device").value;
+            const pkg = document.getElementById("package").value;
+            if (!udid || !pkg) { setMsg("Select device and package", true); return; }
+            window.location.href = `/report/?udid=${encodeURIComponent(udid)}&package=${encodeURIComponent(pkg)}`;
+        }
+        function openHistory() {
+            const udid = document.getElementById("device").value;
+            const pkg = document.getElementById("package").value;
+            if (!udid) { setMsg("Select device", true); return; }
+            const url = `/history/?udid=${encodeURIComponent(udid)}${pkg ? `&package=${encodeURIComponent(pkg)}` : ""}`;
+            window.location.href = url;
+        }
+        
+        async function start() {
+            const udid = document.getElementById("device").value;
+            const pkg = document.getElementById("package").value;
+            const interval = parseFloat(document.getElementById("interval").value || "2");
+            const durationMin = parseFloat(document.getElementById("durationMin").value || "30");
+            const metrics = getSelectedMetrics();
+            if (!udid || !pkg || metrics.length === 0) {
+                setMsg("Select device, package and at least one metric", true);
+                return;
+            }
+            setMsg("");
+            try {
+                await fetch("/api/monitor/start/", { method: "POST", body: JSON.stringify({ udid, package: pkg, metrics, interval, duration_min: durationMin }), headers: { "Content-Type": "application/json" } });
+                if (es) es.close();
+                es = new EventSource(`/api/stream/?udid=${encodeURIComponent(udid)}&package=${encodeURIComponent(pkg)}`);
+                es.onopen = () => { running = true; setButtonsState(); setStatus("Running"); };
+                es.onmessage = () => {};
+                es.onerror = () => { setMsg("SSE stream error", true); running = false; setButtonsState(); setStatus("Stopped"); if (es) es.close(); };
+            } catch(e) {
+                setMsg("Failed to start monitoring", true);
+            }
+        }
+        async function stop() {
+            const udid = document.getElementById("device").value;
+            const pkg = document.getElementById("package").value;
+            try {
+                await fetch("/api/monitor/stop/", { method: "POST", body: JSON.stringify({ udid, package: pkg }), headers: { "Content-Type": "application/json" } });
+            } catch(e) {}
+            if (es) es.close();
+            running = false; setButtonsState(); setStatus("Stopped");
+        }
+        function selectAllPerf() { const s = document.getElementById("perfSelect"); Array.from(s.options).forEach(o => o.selected = true); }
+        function clearPerf() { const s = document.getElementById("perfSelect"); Array.from(s.options).forEach(o => o.selected = false); }
+        function selectAllUi() { const s = document.getElementById("uiSelect"); Array.from(s.options).forEach(o => o.selected = true); }
+        function clearUi() { const s = document.getElementById("uiSelect"); Array.from(s.options).forEach(o => o.selected = false); }
+        document.getElementById("start").addEventListener("click", start);
+        document.getElementById("stop").addEventListener("click", stop);
+        document.getElementById("refreshDevices").addEventListener("click", loadDevices);
+        document.getElementById("report").addEventListener("click", generateReport);
+        document.getElementById("history").addEventListener("click", openHistory);
+        document.getElementById("selectAllPerf").addEventListener("click", selectAllPerf);
+        document.getElementById("clearPerf").addEventListener("click", clearPerf);
+        document.getElementById("selectAllUi").addEventListener("click", selectAllUi);
+        document.getElementById("clearUi").addEventListener("click", clearUi);
+        enableMultiSelect(document.getElementById("perfSelect"));
+        enableMultiSelect(document.getElementById("uiSelect"));
+        loadDevices();
+        loadMetrics();
+        setButtonsState();
+    </script>
+</body>
+</html>

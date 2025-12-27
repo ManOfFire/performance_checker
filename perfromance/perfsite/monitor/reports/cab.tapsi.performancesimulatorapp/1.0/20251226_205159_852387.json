@@ -1,0 +1,602 @@
+{
+  "package": "cab.tapsi.performancesimulatorapp",
+  "udid": "RFCWB0QS9XZ",
+  "app_version": "1.0",
+  "run_id": "20251226_205159_852387",
+  "started_at": 1766769719.852384,
+  "ended_at": 1766769792.0017443,
+  "duration_sec": 72.15,
+  "interval_sec": 2.0,
+  "max_duration_sec": 1800.0,
+  "issue_counts": {
+    "ANR": 12,
+    "Hang": 0,
+    "Stutter": 0,
+    "Minor_Stutter": 0
+  },
+  "fps_avg": {
+    "p50": 5.92,
+    "p90": 7.75,
+    "p95": 8.75,
+    "p99": 23.25,
+    "janky_percentage": 0.05,
+    "total_frames": 52332,
+    "janky_frames": 12,
+    "samples": 12
+  },
+  "last_fps": {
+    "total_frames": 8233,
+    "janky_frames": 1,
+    "janky_percentage": 0.01,
+    "p50": 6,
+    "p90": 7,
+    "p95": 8,
+    "p99": 10
+  },
+  "screenshots": {
+    "ANR": [
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769736.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769739.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769742.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769745.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769748.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769751.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769754.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769757.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769760.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769763.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769766.png",
+      "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769769.png"
+    ]
+  },
+  "issue_events": {
+    "ANR": [
+      {
+        "ts": 1766769737.4228396,
+        "fps": {
+          "total_frames": 397,
+          "janky_frames": 1,
+          "janky_percentage": 0.25,
+          "p50": 5,
+          "p90": 10,
+          "p95": 13,
+          "p99": 150
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769736.png"
+      },
+      {
+        "ts": 1766769740.3457155,
+        "fps": {
+          "total_frames": 1199,
+          "janky_frames": 1,
+          "janky_percentage": 0.08,
+          "p50": 6,
+          "p90": 9,
+          "p95": 10,
+          "p99": 16
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769739.png"
+      },
+      {
+        "ts": 1766769743.332288,
+        "fps": {
+          "total_frames": 1899,
+          "janky_frames": 1,
+          "janky_percentage": 0.05,
+          "p50": 6,
+          "p90": 8,
+          "p95": 9,
+          "p99": 14
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769742.png"
+      },
+      {
+        "ts": 1766769746.2387354,
+        "fps": {
+          "total_frames": 2613,
+          "janky_frames": 1,
+          "janky_percentage": 0.04,
+          "p50": 6,
+          "p90": 8,
+          "p95": 9,
+          "p99": 13
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769745.png"
+      },
+      {
+        "ts": 1766769749.2092762,
+        "fps": {
+          "total_frames": 3313,
+          "janky_frames": 1,
+          "janky_percentage": 0.03,
+          "p50": 6,
+          "p90": 8,
+          "p95": 8,
+          "p99": 12
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769748.png"
+      },
+      {
+        "ts": 1766769752.1282663,
+        "fps": {
+          "total_frames": 4019,
+          "janky_frames": 1,
+          "janky_percentage": 0.02,
+          "p50": 6,
+          "p90": 8,
+          "p95": 8,
+          "p99": 12
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769751.png"
+      },
+      {
+        "ts": 1766769755.0387685,
+        "fps": {
+          "total_frames": 4717,
+          "janky_frames": 1,
+          "janky_percentage": 0.02,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 11
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769754.png"
+      },
+      {
+        "ts": 1766769758.005147,
+        "fps": {
+          "total_frames": 5423,
+          "janky_frames": 1,
+          "janky_percentage": 0.02,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 11
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769757.png"
+      },
+      {
+        "ts": 1766769760.9706595,
+        "fps": {
+          "total_frames": 6137,
+          "janky_frames": 1,
+          "janky_percentage": 0.02,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 10
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769760.png"
+      },
+      {
+        "ts": 1766769763.883515,
+        "fps": {
+          "total_frames": 6843,
+          "janky_frames": 1,
+          "janky_percentage": 0.01,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 10
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769763.png"
+      },
+      {
+        "ts": 1766769766.7790954,
+        "fps": {
+          "total_frames": 7539,
+          "janky_frames": 1,
+          "janky_percentage": 0.01,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 10
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769766.png"
+      },
+      {
+        "ts": 1766769769.6774533,
+        "fps": {
+          "total_frames": 8233,
+          "janky_frames": 1,
+          "janky_percentage": 0.01,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 10
+        },
+        "udid": "RFCWB0QS9XZ",
+        "package": "cab.tapsi.performancesimulatorapp",
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769769.png"
+      }
+    ],
+    "Hang": [],
+    "Stutter": [],
+    "Minor_Stutter": []
+  },
+  "events": [
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769736.161758,
+      "data": {
+        "fps": {
+          "total_frames": 397,
+          "janky_frames": 1,
+          "janky_percentage": 0.25,
+          "p50": 5,
+          "p90": 10,
+          "p95": 13,
+          "p99": 150
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 397,
+            "janky_frames": 1,
+            "janky_percentage": 0.25,
+            "p50": 5,
+            "p90": 10,
+            "p95": 13,
+            "p99": 150
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769736.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769739.5047197,
+      "data": {
+        "fps": {
+          "total_frames": 1199,
+          "janky_frames": 1,
+          "janky_percentage": 0.08,
+          "p50": 6,
+          "p90": 9,
+          "p95": 10,
+          "p99": 16
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 1199,
+            "janky_frames": 1,
+            "janky_percentage": 0.08,
+            "p50": 6,
+            "p90": 9,
+            "p95": 10,
+            "p99": 16
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769739.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769742.4253433,
+      "data": {
+        "fps": {
+          "total_frames": 1899,
+          "janky_frames": 1,
+          "janky_percentage": 0.05,
+          "p50": 6,
+          "p90": 8,
+          "p95": 9,
+          "p99": 14
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 1899,
+            "janky_frames": 1,
+            "janky_percentage": 0.05,
+            "p50": 6,
+            "p90": 8,
+            "p95": 9,
+            "p99": 14
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769742.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769745.4114873,
+      "data": {
+        "fps": {
+          "total_frames": 2613,
+          "janky_frames": 1,
+          "janky_percentage": 0.04,
+          "p50": 6,
+          "p90": 8,
+          "p95": 9,
+          "p99": 13
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 2613,
+            "janky_frames": 1,
+            "janky_percentage": 0.04,
+            "p50": 6,
+            "p90": 8,
+            "p95": 9,
+            "p99": 13
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769745.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769748.3253467,
+      "data": {
+        "fps": {
+          "total_frames": 3313,
+          "janky_frames": 1,
+          "janky_percentage": 0.03,
+          "p50": 6,
+          "p90": 8,
+          "p95": 8,
+          "p99": 12
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 3313,
+            "janky_frames": 1,
+            "janky_percentage": 0.03,
+            "p50": 6,
+            "p90": 8,
+            "p95": 8,
+            "p99": 12
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769748.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769751.2861965,
+      "data": {
+        "fps": {
+          "total_frames": 4019,
+          "janky_frames": 1,
+          "janky_percentage": 0.02,
+          "p50": 6,
+          "p90": 8,
+          "p95": 8,
+          "p99": 12
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 4019,
+            "janky_frames": 1,
+            "janky_percentage": 0.02,
+            "p50": 6,
+            "p90": 8,
+            "p95": 8,
+            "p99": 12
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769751.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769754.19871,
+      "data": {
+        "fps": {
+          "total_frames": 4717,
+          "janky_frames": 1,
+          "janky_percentage": 0.02,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 11
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 4717,
+            "janky_frames": 1,
+            "janky_percentage": 0.02,
+            "p50": 6,
+            "p90": 7,
+            "p95": 8,
+            "p99": 11
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769754.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769757.127209,
+      "data": {
+        "fps": {
+          "total_frames": 5423,
+          "janky_frames": 1,
+          "janky_percentage": 0.02,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 11
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 5423,
+            "janky_frames": 1,
+            "janky_percentage": 0.02,
+            "p50": 6,
+            "p90": 7,
+            "p95": 8,
+            "p99": 11
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769757.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769760.1010678,
+      "data": {
+        "fps": {
+          "total_frames": 6137,
+          "janky_frames": 1,
+          "janky_percentage": 0.02,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 10
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 6137,
+            "janky_frames": 1,
+            "janky_percentage": 0.02,
+            "p50": 6,
+            "p90": 7,
+            "p95": 8,
+            "p99": 10
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769760.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769763.0509675,
+      "data": {
+        "fps": {
+          "total_frames": 6843,
+          "janky_frames": 1,
+          "janky_percentage": 0.01,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 10
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 6843,
+            "janky_frames": 1,
+            "janky_percentage": 0.01,
+            "p50": 6,
+            "p90": 7,
+            "p95": 8,
+            "p99": 10
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769763.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769765.9650388,
+      "data": {
+        "fps": {
+          "total_frames": 7539,
+          "janky_frames": 1,
+          "janky_percentage": 0.01,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 10
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 7539,
+            "janky_frames": 1,
+            "janky_percentage": 0.01,
+            "p50": 6,
+            "p90": 7,
+            "p95": 8,
+            "p99": 10
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769766.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769768.8581214,
+      "data": {
+        "fps": {
+          "total_frames": 8233,
+          "janky_frames": 1,
+          "janky_percentage": 0.01,
+          "p50": 6,
+          "p90": 7,
+          "p95": 8,
+          "p99": 10
+        },
+        "classification": {
+          "issue": "ANR",
+          "metrics": {
+            "total_frames": 8233,
+            "janky_frames": 1,
+            "janky_percentage": 0.01,
+            "p50": 6,
+            "p90": 7,
+            "p95": 8,
+            "p99": 10
+          }
+        },
+        "screenshot": "I:\\performance_checker\\perfromance\\perfsite\\monitor\\reports\\screenshots\\cab.tapsi.performancesimulatorapp\\1.0\\RFCWB0QS9XZ\\ANR\\20251226_205159_852387_1766769769.png"
+      }
+    },
+    {
+      "package": "cab.tapsi.performancesimulatorapp",
+      "udid": "RFCWB0QS9XZ",
+      "ts": 1766769771.7502818,
+      "data": {}
+    }
+  ],
+  "metrics_selected": [
+    "anr",
+    "hang",
+    "jank",
+    "stutter",
+    "minor_stutter"
+  ]
+}

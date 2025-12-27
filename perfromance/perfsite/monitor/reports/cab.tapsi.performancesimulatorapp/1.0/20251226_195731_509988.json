@@ -1,0 +1,36 @@
+{
+  "package": "cab.tapsi.performancesimulatorapp",
+  "udid": "RFCWB0QS9XZ",
+  "app_version": "1.0",
+  "run_id": "20251226_195731_509988",
+  "started_at": 1766766451.5099869,
+  "ended_at": 1766766495.353023,
+  "duration_sec": 43.84,
+  "interval_sec": 2.0,
+  "max_duration_sec": 1800.0,
+  "issue_counts": {
+    "ANR": 4,
+    "Hang": 0,
+    "Stutter": 0,
+    "Minor_Stutter": 0
+  },
+  "fps_avg": {
+    "p50": 6.8,
+    "p90": 9.2,
+    "p95": 12.1,
+    "p99": 39.6,
+    "janky_percentage": 0.12,
+    "total_frames": 24678,
+    "janky_frames": 10,
+    "samples": 10
+  },
+  "last_fps": {
+    "total_frames": 4809,
+    "janky_frames": 1,
+    "janky_percentage": 0.02,
+    "p50": 7,
+    "p90": 9,
+    "p95": 12,
+    "p99": 15
+  }
+}

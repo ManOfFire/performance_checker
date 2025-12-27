@@ -1,0 +1,36 @@
+{
+  "package": "taxi.tap30.passenger",
+  "udid": "RFCWB0QS9XZ",
+  "app_version": "6.10.1",
+  "run_id": "20251226_195438_175507",
+  "started_at": 1766766278.1755025,
+  "ended_at": 1766766290.841363,
+  "duration_sec": 12.67,
+  "interval_sec": 2.0,
+  "max_duration_sec": 1800.0,
+  "issue_counts": {
+    "ANR": 0,
+    "Hang": 0,
+    "Stutter": 0,
+    "Minor_Stutter": 0
+  },
+  "fps_avg": {
+    "p50": 7.0,
+    "p90": 8.0,
+    "p95": 9.0,
+    "p99": 10.0,
+    "janky_percentage": 6.37,
+    "total_frames": 36901,
+    "janky_frames": 2352,
+    "samples": 5
+  },
+  "last_fps": {
+    "total_frames": 7405,
+    "janky_frames": 471,
+    "janky_percentage": 6.36,
+    "p50": 7,
+    "p90": 8,
+    "p95": 9,
+    "p99": 10
+  }
+}
